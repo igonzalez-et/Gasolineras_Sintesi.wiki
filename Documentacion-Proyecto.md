@@ -21,7 +21,7 @@ En esta pestaña, los usuarios pueden realizar consultas a la base de datos para
 Esta funcionalidad permite ver a los usuarios información más detallada de la gasolinera en la que hayan accedido, les permite hacer comentarios en ella, también pueden editarlos o eliminarlos.
 
 ### 2.5. Calculadora de precios:
-Este apartado permite a los usuarios calcular el costo aproximado de un viaje en base al consumo de combustible y la distancia a recorrer. Se utilizarán los datos de la gasolinera seleccionada para obtener el precio actual del combustible.
+Este apartado permite a los usuarios calcular el costo aproximado de un viaje en base al consumo de combustible y la distancia a recorrer. En la calculadora introduces el precio que te cuesta el combustible junto al dinero que vas a pagar.
 
 ### 2.6. Consejos para ahorrar:
 En esta sección, se proporcionarán consejos prácticos y recomendaciones para ayudar a los usuarios a ahorrar combustible y optimizar su consumo.
