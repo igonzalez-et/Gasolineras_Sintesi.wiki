@@ -18,7 +18,7 @@ Esta pestaña muestra una breve introducción al buscador de gasolineras y propo
 En esta pestaña, los usuarios pueden realizar consultas a la base de datos para encontrar gasolineras. Los resultados se mostrarán en una lista, y se podrán filtrar por ubicación, precios o servicios ofrecidos. También en este apartado, los usuarios podrán escoger sus gasolineras favoritas.
 
 ### 2.4. Detalles Gasolinera:
-Esta funcionalidad permite ver a los usuarios informacién més detallada de la gasolinera en la que hayan clicado, les permite hacer comentarios en ella, también pueden editarlos o eliminarlos.
+Esta funcionalidad permite ver a los usuarios información más detallada de la gasolinera en la que hayan clicado, les permite hacer comentarios en ella, también pueden editarlos o eliminarlos.
 
 ### 2.5. Calculadora de precios:
 Esta funcionalidad permite a los usuarios calcular el costo aproximado de un viaje en base al consumo de combustible y la distancia a recorrer. Se utilizarán los datos de la gasolinera seleccionada para obtener el precio actual del combustible.
