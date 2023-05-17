@@ -17,16 +17,19 @@ Esta pestaña muestra una breve introducción al buscador de gasolineras y propo
 ### 2.3. Buscador de gasolineras:
 En esta pestaña, los usuarios pueden realizar consultas a la base de datos para encontrar gasolineras. Los resultados se mostrarán en una lista, y se podrán filtrar por ubicación, precios o servicios ofrecidos.
 
-### 2.4. Calculadora de precios:
+### 2.4. Detalles Gasolinera:
+Esta funcionalidad permite ver a los usuarios informacién més detallada de la gasolinera en la que hayan clicado, les permite hacer comentarios en ella, también pueden editarlos o eliminarlos.
+
+### 2.5. Calculadora de precios:
 Esta funcionalidad permite a los usuarios calcular el costo aproximado de un viaje en base al consumo de combustible y la distancia a recorrer. Se utilizarán los datos de la gasolinera seleccionada para obtener el precio actual del combustible.
 
-### 2.5. Consejos para ahorrar:
+### 2.6. Consejos para ahorrar:
 En esta sección, se proporcionarán consejos prácticos y recomendaciones para ayudar a los usuarios a ahorrar combustible y optimizar su consumo.
 
-### 2.6. Búsqueda de usuarios:
+### 2.7. Búsqueda de usuarios:
 Los usuarios podrán buscar y visualizar perfiles de otros usuarios registrados en la plataforma y ver sus gasolineras favoritas en caso de que tengan la cuenta privada. Esto fomenta la interacción entre los usuarios y les permite compartir información relacionada con las gasolineras.
 
-### 2.7. Perfil:
+### 2.8. Perfil:
 En esta pestaña, los usuarios podrán editar su perfil personal, incluyendo información básica, preferencias de búsqueda y otros datos relevantes.
 
 
@@ -37,8 +40,7 @@ Base de datos: MySQL
 
 API utilizada: API del gobierno de España para obtener datos de gasolineras
 
-Equipo de desarrollo:
+## Equipo de desarrollo:
+
 - Iker González Lumbreras
 - Aleix Sastre Moreno
-
-Esta documentación proporciona una visión general del proyecto de Síntesis, detallando la estructura de la página, las funcionalidades principales y las tecnologías utilizadas.
