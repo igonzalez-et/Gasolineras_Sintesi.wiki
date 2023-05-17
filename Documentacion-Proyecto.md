@@ -30,7 +30,7 @@ En esta sección, se proporcionarán consejos prácticos y recomendaciones para 
 Los usuarios podrán buscar y visualizar perfiles de otros usuarios registrados en la plataforma y ver sus gasolineras favoritas en caso de que tengan la cuenta privada. Esto fomenta la interacción entre los usuarios y les permite compartir información relacionada con las gasolineras.
 
 ### 2.8. Perfil:
-En esta pestaña, los usuarios podrán editar su perfil personal, incluyendo información básica, preferencias de búsqueda y otros datos relevantes.
+En esta pestaña, los usuarios podrán editar su perfil personal, incluyendo información básica junto a las gasolineras que el propio usuario ha añadido como sus favoritas.
 
 
 ## Tecnologías utilizadas:
